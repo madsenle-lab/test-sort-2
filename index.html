@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather or Climate? Strong and Weak Indicators</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="activity" id="activity">
+    <header class="intro panel">
+      <p class="eyebrow">Weather and climate</p>
+      <h1>Which indicators would help you respond?</h1>
+      <p>A fellow gardener says to you:</p>
+      <blockquote>“I’m not sure climate change is happening here—we just had a really cold winter this year.”</blockquote>
+      <p>Sort each response into <strong>Strong Indicators</strong> or <strong>Weak Indicators</strong>. The goal is not to win an argument, but to share information that helps distinguish weather from climate.</p>
+      <details>
+        <summary>How to use this activity</summary>
+        <p>Drag each card into a category, or use the category menu on the card. When every card has been placed, select <strong>Check answers</strong>.</p>
+      </details>
+    </header>
+
+    <p id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+
+    <section class="workspace" aria-label="Sorting activity">
+      <section class="source panel" aria-labelledby="responses-heading">
+        <div class="section-heading">
+          <h2 id="responses-heading">Responses to sort</h2>
+          <span id="remaining-count" class="count"></span>
+        </div>
+        <div id="card-bank" class="card-list bank" data-zone="unassigned" aria-label="Unsorted responses"></div>
+      </section>
+
+      <section class="drop-grid" aria-label="Answer categories">
+        <div class="drop-zone panel" id="strong-zone" data-zone="strong" tabindex="0" aria-labelledby="strong-heading" aria-describedby="strong-description">
+          <div class="zone-heading">
+            <h2 id="strong-heading">Strong Indicators</h2>
+            <span class="zone-count" aria-hidden="true">0</span>
+          </div>
+          <p id="strong-description">Evidence based on long-term patterns, trends, or broader comparisons.</p>
+          <div class="card-list" id="strong-list"></div>
+          <p class="empty-hint">Drop cards here</p>
+        </div>
+
+        <div class="drop-zone panel" id="weak-zone" data-zone="weak" tabindex="0" aria-labelledby="weak-heading" aria-describedby="weak-description">
+          <div class="zone-heading">
+            <h2 id="weak-heading">Weak Indicators</h2>
+            <span class="zone-count" aria-hidden="true">0</span>
+          </div>
+          <p id="weak-description">Claims based on a single event, a short forecast, or an unhelpful response.</p>
+          <div class="card-list" id="weak-list"></div>
+          <p class="empty-hint">Drop cards here</p>
+        </div>
+      </section>
+    </section>
+
+    <div class="actions panel" aria-label="Activity controls">
+      <button id="check-button" class="primary" type="button">Check answers</button>
+      <button id="reset-button" class="secondary" type="button">Start over</button>
+    </div>
+
+    <section id="feedback" class="feedback panel" tabindex="-1" hidden>
+      <h2 id="feedback-heading">Feedback</h2>
+      <p id="score-text" class="score"></p>
+      <p id="feedback-text"></p>
+      <details id="answer-summary">
+        <summary>Review the reasoning</summary>
+        <div class="reasoning-grid">
+          <div>
+            <h3>Strong indicators</h3>
+            <ul id="strong-summary"></ul>
+          </div>
+          <div>
+            <h3>Weak indicators</h3>
+            <ul id="weak-summary"></ul>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <noscript>
+      <p class="panel">This activity requires JavaScript. Please enable JavaScript or contact your instructor for an alternative version.</p>
+    </noscript>
+  </main>
+</body>
+</html>
